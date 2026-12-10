@@ -1,4 +1,4 @@
-# Hey, I'm Masoud Salik 👋
+# I'm Masoud Salik 👋
 
 ### Builder & AI Enthusiast
 
